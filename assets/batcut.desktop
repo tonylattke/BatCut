@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=BatCut
+Comment=Video and audio editor with FFmpeg
+Comment[es]=Editor de video y audio con FFmpeg
+Exec=BatCut %F
+Icon=batcut
+Terminal=false
+Categories=AudioVideo;Video;Audio;AudioVideoEditing;
+MimeType=video/mp4;video/x-matroska;audio/mpeg;audio/mp4;audio/ogg;audio/x-wav;audio/flac;audio/x-opus+ogg;audio/aac;

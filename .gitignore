@@ -1,0 +1,11 @@
+build/
+dist/
+build-*/
+out/
+.vs/
+.vscode/
+*.user
+CMakeUserPresets.json
+.deps/
+__pycache__/
+*.batcut-tmp*
